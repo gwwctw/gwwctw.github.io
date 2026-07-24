@@ -1,0 +1,18 @@
+# ── Qoka research content (not part of the website) ──
+.qoka/
+.claude/
+analysis/
+autopipe/
+data/
+notes/
+paper/
+references/
+reviews/
+
+# loose research files
+*.txt
+osimertinib-summary.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
